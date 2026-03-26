@@ -1,0 +1,12 @@
+# Apex 5280
+
+Welcome to the central documentation repository for **Apex 5280**, a business specializing in customized racing simulators for both business and residential clients. 
+
+This repository acts as the central guide to build and execute the business plan, keeping everything documented and accessible across different environments.
+
+## Documentation Index
+
+- [Business Plan](docs/business_plan.md): Mission, vision, target audience, and competitive analysis.
+- [Product Specifications](docs/product_specs.md): Hardware, software, custom fabrication details, and pricing tiers.
+- [Operations & Logistics](docs/operations.md): Setup, build process, supplier links, and installation guides.
+- [Marketing & Sales](docs/marketing.md): Brand guidelines, marketing strategies, and sales channels.
