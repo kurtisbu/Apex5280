@@ -4,6 +4,9 @@ Welcome to the central documentation repository for **Apex 5280**, a business sp
 
 This repository acts as the central guide to build and execute the business plan, keeping everything documented and accessible across different environments.
 
+## Digital Presence
+- **Website Repository:** [speed-builds-hub](https://github.com/kurtisbu/speed-builds-hub) (Built via Lovable)
+
 ## Documentation Index
 
 - [Business Plan](docs/business_plan.md): Mission, vision, target audience, and competitive analysis.
