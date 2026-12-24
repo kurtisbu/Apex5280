@@ -5,7 +5,7 @@ Welcome to the central documentation repository for **Apex 5280**, a business sp
 This repository acts as the central guide to build and execute the business plan, keeping everything documented and accessible across different environments.
 
 ## Digital Presence
-- **Website Repository:** [speed-builds-hub](https://github.com/kurtisbu/speed-builds-hub) (Built via Lovable)
+- **Website Repository:** [speed-builds-hub](https://github.com/kurtisbu/speed-builds-hub) (custom site, being moved from Lovable to Netlify)
 
 ## Documentation Index
 
@@ -13,3 +13,4 @@ This repository acts as the central guide to build and execute the business plan
 - [Product Specifications](docs/product_specs.md): Hardware, software, custom fabrication details, and pricing tiers.
 - [Operations & Logistics](docs/operations.md): Setup, build process, supplier links, and installation guides.
 - [Marketing & Sales](docs/marketing.md): Brand guidelines, marketing strategies, and sales channels.
+- [First Client Plan](docs/marketing/first_client_plan.md): Marketing funnels, 30-day plan, and outreach templates.
