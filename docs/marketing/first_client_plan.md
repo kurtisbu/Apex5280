@@ -20,12 +20,12 @@
 
 ## Decide before launch
 
-- [ ] **Setup visit price.** Decide what's included, how long it takes, and the travel area. Offer one fixed-scope visit so people can say yes quickly.
+- [x] **Setup visit price.** $249 for up to 3 hours. Travel included in Denver metro and Boulder, plus $50 for Fort Collins, Greeley or Colorado Springs.
 - [x] **Positioning.** Present as a professional, full-price service. No founding or launch discounts. Build trust with clear pricing, fixed scopes, written quotes and fast replies. Never claim past builds, client numbers or years in business that aren't real, and answer honestly if asked.
 - [ ] **Deposit terms.** Suggested: the hardware is paid for before it's ordered.
 - [x] **What "starting at" includes.** Hardware and labor are both included. The entry tier uses the customer's own PC or console.
 - [ ] **Check each tier against real parts prices.** Build one actual parts list per tier, with tax and shipping, before quoting.
-- [x] **Service area.** Denver metro, Boulder, Fort Collins, Greeley and Colorado Springs. Decide on a travel fee for the farther cities.
+- [x] **Service area.** Denver metro, Boulder, Fort Collins, Greeley and Colorado Springs.
 - [ ] **Basics.** Business registration, sales tax, liability insurance and a simple service agreement. Check Colorado requirements.
 
 ## How a lead moves
