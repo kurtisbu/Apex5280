@@ -23,7 +23,9 @@
 - [ ] **Setup visit price.** Decide what's included, how long it takes, and the travel area. Offer one fixed-scope visit so people can say yes quickly.
 - [ ] **Founding client offer.** Suggested: a reduced labor rate for the first three clients in exchange for photos and an honest review. Discount labor, never hardware. Ask for a review, not a positive one.
 - [ ] **Deposit terms.** Suggested: the hardware is paid for before it's ordered.
-- [ ] **What "starting at" includes.** The site's $3,000 / $7,500 / $15,000 tiers must say whether hardware is included.
+- [x] **What "starting at" includes.** Hardware and labor are both included. The entry tier uses the customer's own PC or console.
+- [ ] **Check each tier against real parts prices.** Build one actual parts list per tier, with tax and shipping, before quoting.
+- [x] **Service area.** Denver metro, Boulder, Fort Collins, Greeley and Colorado Springs. Decide on a travel fee for the farther cities.
 - [ ] **Basics.** Business registration, sales tax, liability insurance and a simple service agreement. Check Colorado requirements.
 
 ## How a lead moves
@@ -57,6 +59,18 @@
 - Follow up with everyone who hasn't answered, once.
 - Look at which source produced real conversations. Do more of that and drop the weakest.
 - Consider a small search ad test only if direct contact is producing calls. Send it to `/rig-setup`.
+
+## Demo rig
+
+A modest demo rig is worth having. It gives us practice, real photos and something people can try.
+
+- **Start from the rig we already have.** Tidy the cables, light it well and photograph it. Upgrade the weakest parts first.
+- **Aim for the entry or middle tier,** because that's what a first customer is likely to buy. Set a spending cap up front.
+- **Keep it portable,** so it can go to karting tracks, car meets and venue visits.
+- **Record the build:** parts, cost, hours and problems. That becomes the first real quote template and checklist.
+- **Only show it as a demo rig,** never as a customer's build.
+
+Take on work in order of difficulty: setup visits, then single-screen builds, then triples with a PC. Leave motion and multi-rig venue jobs until those go smoothly.
 
 ## Track every link
 
@@ -112,4 +126,4 @@ Commercial email rules (CAN-SPAM) call for a valid postal address and a way to o
 
 ## Hold off on for now
 
-Leagues, a newsletter, Discord events and AI agents all need an audience or customers first. Motion rigs and "North Star" builds are good to talk about, but don't buy demo hardware before there's a paying client.
+Leagues, a newsletter, Discord events and AI agents all need an audience or customers first. Motion rigs and "North Star" builds are good to talk about, but don't buy hardware at that level for a demo.
