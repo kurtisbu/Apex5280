@@ -21,7 +21,7 @@
 ## Decide before launch
 
 - [ ] **Setup visit price.** Decide what's included, how long it takes, and the travel area. Offer one fixed-scope visit so people can say yes quickly.
-- [ ] **Founding client offer.** Suggested: a reduced labor rate for the first three clients in exchange for photos and an honest review. Discount labor, never hardware. Ask for a review, not a positive one.
+- [x] **Positioning.** Present as a professional, full-price service. No founding or launch discounts. Build trust with clear pricing, fixed scopes, written quotes and fast replies. Never claim past builds, client numbers or years in business that aren't real, and answer honestly if asked.
 - [ ] **Deposit terms.** Suggested: the hardware is paid for before it's ordered.
 - [x] **What "starting at" includes.** Hardware and labor are both included. The entry tier uses the customer's own PC or console.
 - [ ] **Check each tier against real parts prices.** Build one actual parts list per tier, with tax and shipping, before quoting.
@@ -51,7 +51,7 @@
 - Join local sim racing, karting and car groups. Answer questions before you post any offer, and follow each group's rules on promotion.
 
 ### Week 3: make the offer
-- Post the founding client offer where it's allowed, and list the service on local marketplaces.
+- Post the setup service where it's allowed, and list it on local marketplaces.
 - Contact 20 businesses by email or in person (template below).
 - Talk to local karting tracks and PC repair shops about referrals.
 
@@ -76,7 +76,7 @@ Take on work in order of difficulty: setup visits, then single-screen builds, th
 
 Add tags to any link you share. The quote email then shows where the lead came from.
 
-    https://apex5280.racing/rig-setup?utm_source=facebook&utm_campaign=founding
+    https://apex5280.racing/rig-setup?utm_source=facebook&utm_campaign=setup
     https://apex5280.racing/business?utm_source=email&utm_campaign=venues
 
 ## Weekly scoreboard
@@ -93,17 +93,17 @@ These are starting targets, not industry benchmarks. If contacts are high but co
 ## Templates
 
 ### Someone you know
-> Hey [name], I'm starting a business setting up and building racing simulators around Denver. I'm looking for my first few clients. Do you know anyone with a sim rig that's in boxes, or not working the way they want? Happy to take a look and tell them what I'd do.
+> Hey [name], I run Apex 5280. We set up, tune and build racing simulators around Denver. Do you know anyone with a sim rig that's in boxes, or not working the way they want? Happy to take a look and tell them what I'd do.
 
 ### Local group post (where promotion is allowed)
-> Front Range sim racers: I'm launching Apex 5280 and looking for three founding clients. If your rig is still in boxes, or your force feedback, monitors or PC never felt right, I'll come to you and get it sorted. Reduced labor rate in exchange for photos and an honest review. Tell me what you have and what's bugging you: [tracked link]
+> Front Range sim racers: Apex 5280 does in-home rig setup and tuning. If your rig is still in boxes, or your force feedback, monitors or PC never felt right, we'll come to you and get it sorted, for a fixed price agreed up front. Tell us what you have and what's bugging you: [tracked link]
 
 ### Business email
 > Subject: Racing simulator at [business]
 >
 > Hi [name],
 >
-> I run Apex 5280, a new Denver company that builds and installs racing simulators. I think one could work well at [business] because [specific reason, such as the space by the bar or your corporate events].
+> I run Apex 5280, a Denver company that builds and installs racing simulators. I think one could work well at [business] because [specific reason, such as the space by the bar or your corporate events].
 >
 > Could I stop by for 15 minutes to look at the space and tell you what it would take? If it isn't a fit, I'll say so.
 >
@@ -122,7 +122,7 @@ Commercial email rules (CAN-SPAM) call for a valid postal address and a way to o
 > Hi [name], checking in on the quote I sent. Is anything unclear, or is the budget not quite right? I can adjust the scope if so.
 
 ### Review request
-> Hi [name], how's the rig running? If you have a minute, an honest review would really help a new business: [link]. And if anything isn't right, tell me and I'll fix it.
+> Hi [name], how's the rig running? If you have a minute, an honest review would really help: [link]. And if anything isn't right, tell me and I'll fix it.
 
 ## Hold off on for now
 
