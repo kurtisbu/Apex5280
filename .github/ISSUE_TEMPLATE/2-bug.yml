@@ -1,0 +1,37 @@
+name: Bug
+description: Something is wrong or broken, including incorrect documents
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: "This repository is public. Leave out customer names, contact details and private pricing."
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: "What should be true once this is fixed?"
+      placeholder: "Quote requests arrive by email every time."
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: "Why does it matter, and why now? What happens if we don't do it?"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: "What happens now, what did you expect, and how can someone see it for themselves?"
+    validations:
+      required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: "How will we check it's finished? Leave blank if you're not sure; triage will fill it in."
+      placeholder: "- [ ] "
+    validations:
+      required: false

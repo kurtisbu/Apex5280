@@ -1,0 +1,37 @@
+name: Idea
+description: Something worth considering
+labels: [idea, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: "This repository is public. Leave out customer names, contact details and private pricing."
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: "What would this achieve if it worked?"
+      placeholder: "More rig owners hear about us from people they trust."
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: "Why does it matter, and why now? What happens if we don't do it?"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: "What is the idea, and what would the smallest useful version look like?"
+    validations:
+      required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: "How will we check it's finished? Leave blank if you're not sure; triage will fill it in."
+      placeholder: "- [ ] "
+    validations:
+      required: false

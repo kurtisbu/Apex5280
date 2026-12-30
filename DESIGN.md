@@ -1,6 +1,6 @@
 # Apex 5280 Design Document
 
-**This is the single source of truth for Apex 5280.** Every idea, decision and open question is recorded here. Other files in this repository hold supporting detail; if one disagrees with this document, this document wins.
+**This is the single source of truth for Apex 5280.** Decisions, plans and current facts are recorded here. New requests, bugs and ideas are [tickets](docs/agents/tickets.md). Other files in this repository hold supporting detail; if one disagrees with this document, this document wins.
 
 _Last updated: 2026-12-30_
 
@@ -8,9 +8,9 @@ _Last updated: 2026-12-30_
 
 ## 1. How this document works
 
-1. **New idea:** add a row to the [idea register](#11-idea-register), even if it's rough.
+1. **New request, bug or idea:** create a [ticket](docs/agents/tickets.md) with a goal, description and reason, even if it's rough.
 2. **Decision made:** add it to the [decision log](#4-decision-log) with the next number, mark any older decision it overrides, then update the sections it affects.
-3. **Idea dropped:** mark it Dropped and say why. Don't delete it.
+3. **Idea dropped:** close its ticket with the reason. If it's in the idea register, mark it Dropped there and say why. Don't delete it.
 4. **Too much detail:** put it in a supporting document, link it from here, and keep the summary here.
 5. **IDs are permanent.** Don't reuse or renumber them.
 
@@ -46,14 +46,15 @@ Lead with rig setup visits. They need no inventory, are a small decision for the
 - If only part of a decision is overridden, the rest still applies.
 - Dates are when each decision was recorded in this repository.
 
-**Next number: D-14.** Newest first.
+**Next number: D-15.** Newest first.
 
 | No. | Date | Decision | Overrides | Status |
 |---|---|---|---|---|
+| D-14 | 2026-12-30 | Every request, bug and idea is a ticket with a goal, description and reason, and every session works from a ticket. Tickets live in GitHub Issues. This document keeps decisions. | D-10, in part | In force |
 | D-13 | 2026-12-30 | Keep a numbered decision log in this document. Newer decisions override older ones. | – | In force |
 | D-12 | 2026-12-30 | Host one small in-person sim night a month. Leagues, a newsletter, Discord events and AI agents stay on hold. | D-03, in part | In force |
 | D-11 | 2026-12-30 | Build partnerships with local car and racing clubs. Get involved before pitching. | – | In force |
-| D-10 | 2026-12-30 | This document is the single source of truth. | – | In force |
+| D-10 | 2026-12-30 | This document is the single source of truth. | – | Partly overridden by D-14 |
 | D-09 | 2026-12-25 | A setup visit costs $249 for up to 3 hours. Travel is included in Denver metro and Boulder, and adds $50 for Fort Collins, Greeley or Colorado Springs. | – | In force |
 | D-08 | 2026-12-25 | Never claim past builds, client numbers or years in business that aren't real. Answer honestly if asked. | – | In force |
 | D-07 | 2026-12-25 | Operate as a professional, full-price service with no founding or launch discounts. | – | In force |
@@ -147,6 +148,8 @@ Researched 2026-12-29 from search results only. Confirm dates, contacts and term
 - **Job:** back up direct conversations and capture quote requests, which arrive by email.
 
 ## 11. Idea register
+
+Ideas recorded before tickets began (D-14). Don't add rows; create a [ticket](docs/agents/tickets.md) for anything new. When one of these is taken up, create a ticket and link it in the notes.
 
 | ID | Idea | Status | Notes or trigger |
 |---|---|---|---|

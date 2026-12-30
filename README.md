@@ -4,7 +4,9 @@ Welcome to the central documentation repository for **Apex 5280**, a business sp
 
 This repository acts as the central guide to build and execute the business plan, keeping everything documented and accessible across different environments.
 
-**Start with the [Design Document](DESIGN.md).** It is the single source of truth for every idea, decision and open question. The documents below hold supporting detail.
+**Start with the [Design Document](DESIGN.md).** It is the single source of truth for decisions and plans. The documents below hold supporting detail.
+
+**Requests, bugs and ideas are [tickets](https://github.com/kurtisbu/apex5280/issues).** Each needs a goal, a description and a reason. See [how tickets work](docs/agents/tickets.md).
 
 ## Digital Presence
 - **Website Repository:** [speed-builds-hub](https://github.com/kurtisbu/speed-builds-hub) (custom site, being moved from Lovable to Netlify)
