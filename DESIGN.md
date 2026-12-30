@@ -4,12 +4,12 @@
 
 _Last updated: 2026-12-30_
 
-**Contents:** [How this works](#1-how-this-document-works) · [Business](#2-the-business) · [Current focus](#3-current-focus) · [Decisions](#4-decisions) · [Offers](#5-offers) · [Customers and sales](#6-customers-and-sales) · [Community and partnerships](#7-community-and-partnerships) · [Product income](#8-product-income) · [Operations](#9-operations) · [Website](#10-website-and-systems) · [Idea register](#11-idea-register) · [Open questions](#12-open-questions) · [Conflicts](#13-conflicts-to-resolve) · [Supporting docs](#14-supporting-documents)
+**Contents:** [How this works](#1-how-this-document-works) · [Business](#2-the-business) · [Current focus](#3-current-focus) · [Decision log](#4-decision-log) · [Offers](#5-offers) · [Customers and sales](#6-customers-and-sales) · [Community and partnerships](#7-community-and-partnerships) · [Product income](#8-product-income) · [Operations](#9-operations) · [Website](#10-website-and-systems) · [Idea register](#11-idea-register) · [Open questions](#12-open-questions) · [Conflicts](#13-conflicts-to-resolve) · [Supporting docs](#14-supporting-documents)
 
 ## 1. How this document works
 
 1. **New idea:** add a row to the [idea register](#11-idea-register), even if it's rough.
-2. **Decision made:** add it to [decisions](#4-decisions) with a date, then update the section it affects.
+2. **Decision made:** add it to the [decision log](#4-decision-log) with the next number, mark any older decision it overrides, then update the sections it affects.
 3. **Idea dropped:** mark it Dropped and say why. Don't delete it.
 4. **Too much detail:** put it in a supporting document, link it from here, and keep the summary here.
 5. **IDs are permanent.** Don't reuse or renumber them.
@@ -37,24 +37,32 @@ Apex 5280 sets up, tunes and builds custom racing simulators for homes and busin
 
 Lead with rig setup visits. They need no inventory, are a small decision for the customer, and produce the photos and review that larger sales need. The week-by-week plan and message templates are in the [first client plan](docs/marketing/first_client_plan.md).
 
-## 4. Decisions
+## 4. Decision log
 
-Dates are when each decision was recorded in this repository.
+**The newest decision wins.** If two decisions conflict, follow the one with the higher number. The log also overrides every other section of this document.
 
-| ID | Date | Decision |
-|---|---|---|
-| D-01 | 2026-12-24 | Lead with rig setup and tuning. Home builds come second, business and venue work third. |
-| D-02 | 2026-12-24 | Contact people directly before spending on ads or relying on search. |
-| D-03 | 2026-12-24 | Hold off on leagues, a newsletter, Discord events and AI agents until there is an audience or customers. Amended by D-12. |
-| D-04 | 2026-12-25 | Serve Denver metro, Boulder, Fort Collins, Greeley and Colorado Springs. |
-| D-05 | 2026-12-25 | "Starting at" prices include hardware and labor. The entry tier uses the customer's own PC or console. |
-| D-06 | 2026-12-25 | Build a portable, entry or middle tier demo rig, starting from the rig we already have. Show it only as a demo, never as a customer build. |
-| D-07 | 2026-12-25 | Operate as a professional, full-price service with no founding or launch discounts. |
-| D-08 | 2026-12-25 | Never claim past builds, client numbers or years in business that aren't real. Answer honestly if asked. |
-| D-09 | 2026-12-25 | A setup visit costs $249 for up to 3 hours. Travel is included in Denver metro and Boulder, and adds $50 for Fort Collins, Greeley or Colorado Springs. |
-| D-10 | 2026-12-30 | This document is the single source of truth. |
-| D-11 | 2026-12-30 | Build partnerships with local car and racing clubs. Get involved before pitching. |
-| D-12 | 2026-12-30 | Host one small in-person sim night a month. This amends D-03; leagues, a newsletter, Discord events and AI agents stay on hold. |
+- Give each decision the next number. Never reuse or renumber.
+- Don't rewrite or delete an old decision. Add a new one, say which it overrides, and update the old one's status.
+- If only part of a decision is overridden, the rest still applies.
+- Dates are when each decision was recorded in this repository.
+
+**Next number: D-14.** Newest first.
+
+| No. | Date | Decision | Overrides | Status |
+|---|---|---|---|---|
+| D-13 | 2026-12-30 | Keep a numbered decision log in this document. Newer decisions override older ones. | – | In force |
+| D-12 | 2026-12-30 | Host one small in-person sim night a month. Leagues, a newsletter, Discord events and AI agents stay on hold. | D-03, in part | In force |
+| D-11 | 2026-12-30 | Build partnerships with local car and racing clubs. Get involved before pitching. | – | In force |
+| D-10 | 2026-12-30 | This document is the single source of truth. | – | In force |
+| D-09 | 2026-12-25 | A setup visit costs $249 for up to 3 hours. Travel is included in Denver metro and Boulder, and adds $50 for Fort Collins, Greeley or Colorado Springs. | – | In force |
+| D-08 | 2026-12-25 | Never claim past builds, client numbers or years in business that aren't real. Answer honestly if asked. | – | In force |
+| D-07 | 2026-12-25 | Operate as a professional, full-price service with no founding or launch discounts. | – | In force |
+| D-06 | 2026-12-25 | Build a portable, entry or middle tier demo rig, starting from the rig we already have. Show it only as a demo, never as a customer build. | – | In force |
+| D-05 | 2026-12-25 | "Starting at" prices include hardware and labor. The entry tier uses the customer's own PC or console. | – | In force |
+| D-04 | 2026-12-25 | Serve Denver metro, Boulder, Fort Collins, Greeley and Colorado Springs. | – | In force |
+| D-03 | 2026-12-24 | Hold off on leagues, a newsletter, Discord events and AI agents until there is an audience or customers. | – | Partly overridden by D-12 |
+| D-02 | 2026-12-24 | Contact people directly before spending on ads or relying on search. | – | In force |
+| D-01 | 2026-12-24 | Lead with rig setup and tuning. Home builds come second, business and venue work third. | – | In force |
 
 ## 5. Offers
 
