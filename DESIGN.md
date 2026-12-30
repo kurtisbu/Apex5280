@@ -45,7 +45,7 @@ Dates are when each decision was recorded in this repository.
 |---|---|---|
 | D-01 | 2026-12-24 | Lead with rig setup and tuning. Home builds come second, business and venue work third. |
 | D-02 | 2026-12-24 | Contact people directly before spending on ads or relying on search. |
-| D-03 | 2026-12-24 | Hold off on leagues, a newsletter, Discord events and AI agents until there is an audience or customers. |
+| D-03 | 2026-12-24 | Hold off on leagues, a newsletter, Discord events and AI agents until there is an audience or customers. Amended by D-12. |
 | D-04 | 2026-12-25 | Serve Denver metro, Boulder, Fort Collins, Greeley and Colorado Springs. |
 | D-05 | 2026-12-25 | "Starting at" prices include hardware and labor. The entry tier uses the customer's own PC or console. |
 | D-06 | 2026-12-25 | Build a portable, entry or middle tier demo rig, starting from the rig we already have. Show it only as a demo, never as a customer build. |
@@ -53,6 +53,8 @@ Dates are when each decision was recorded in this repository.
 | D-08 | 2026-12-25 | Never claim past builds, client numbers or years in business that aren't real. Answer honestly if asked. |
 | D-09 | 2026-12-25 | A setup visit costs $249 for up to 3 hours. Travel is included in Denver metro and Boulder, and adds $50 for Fort Collins, Greeley or Colorado Springs. |
 | D-10 | 2026-12-30 | This document is the single source of truth. |
+| D-11 | 2026-12-30 | Build partnerships with local car and racing clubs. Get involved before pitching. |
+| D-12 | 2026-12-30 | Host one small in-person sim night a month. This amends D-03; leagues, a newsletter, Discord events and AI agents stay on hold. |
 
 ## 5. Offers
 
@@ -91,7 +93,7 @@ Dates are when each decision was recorded in this repository.
 
 ## 7. Community and partnerships
 
-**Proposed approach:** join real-world clubs first, then host one small sim night a month. Get involved before pitching.
+**Agreed approach (D-11, D-12):** join real-world clubs first, then host one small sim night a month. Get involved before pitching. The first asks below are suggestions, and the sim venue partnerships are still Proposed (I-14).
 
 Researched 2026-12-29 from search results only. Confirm dates, contacts and terms with each group.
 
@@ -107,7 +109,7 @@ Researched 2026-12-29 from search results only. Confirm dates, contacts and term
 | [High Plains Raceway](https://www.rmpbs.org/blogs/outdoors/high-plains-raceway) | Owned by amateur racing clubs | Introductions to member clubs | Not contacted |
 | [Lafayette Cars & Coffee](https://www.getoutgarage.com/events/cars-and-coffee/co/lafayette) | Local visibility, less targeted | Demo rig; confirm the date first | Not contacted |
 
-**Proposed group:** "Front Range Sim Racers, hosted by Apex 5280." One free night a month with one car, one track and a hot-lap board. Collect contact details with permission. Consider a league once about 15 people attend regularly. Have liability insurance and a waiver before any public demo.
+**Monthly sim night (agreed, D-12).** Suggested format and working name: "Front Range Sim Racers, hosted by Apex 5280." One free night a month with one car, one track and a hot-lap board. Collect contact details with permission. Consider a league once about 15 people attend regularly. Have liability insurance and a waiver before any public demo.
 
 ## 8. Product income
 
@@ -154,9 +156,9 @@ Researched 2026-12-29 from search results only. Confirm dates, contacts and term
 | I-11 | Client showcase stories | Later | Needs a client and their permission |
 | I-12 | Showroom or pop-up events | Later | Needs a demo rig and insurance |
 | **Community and partnerships** | | | |
-| I-13 | Partner with local car and racing clubs | Proposed | Section 7 |
+| I-13 | Partner with local car and racing clubs | Active | D-11, section 7 |
 | I-14 | Partner with sim venues on maintenance and referrals | Proposed | Section 7 |
-| I-15 | Front Range Sim Racers monthly night | Proposed | Would amend D-03 if agreed |
+| I-15 | Front Range Sim Racers monthly night | Active | D-12; name, venue and date not set (Q-09) |
 | I-16 | Club vs. club sim challenge | Proposed | Needs I-15 and interested clubs |
 | I-17 | Sponsor a local racing series or karting track | Later | Needs revenue |
 | I-18 | [Apex 5280 League seasons](docs/community/league_seasons.md) | Later | About 15 regulars (proposed trigger) |
@@ -184,11 +186,12 @@ Researched 2026-12-29 from search results only. Confirm dates, contacts and term
 | Q-01 | What are the deposit terms? Suggested: hardware is paid for before it's ordered. | First home build quote |
 | Q-02 | What does each tier really cost, including tax and shipping? | First home build quote |
 | Q-03 | Are registration, sales tax, liability insurance and a service agreement in place? | First paid job |
-| Q-04 | Do we agree to the club partnerships and monthly sim night (I-13 to I-16)? | Outreach |
+| Q-04 | Do we also agree to sim venue partnerships (I-14) and a club vs. club challenge (I-16)? Club partnerships and the sim night were agreed in D-11 and D-12. | Venue outreach |
 | Q-05 | Do we agree to the affiliate and dealer approach (I-21, I-22)? | Applying |
 | Q-06 | What are our warranty terms, separate from the manufacturers'? | First home build |
 | Q-07 | Who are our local competitors and how do we compare? | Business and venue outreach |
 | Q-08 | Could customers confuse us with [Apex Sim Racing](https://www.apexsimracing.com/), a US sim gear dealer? | Wider marketing |
+| Q-09 | What are the sim night's name, venue, date and rigs, and are insurance and a waiver ready? | Announcing the first night |
 
 ## 13. Conflicts to resolve
 
